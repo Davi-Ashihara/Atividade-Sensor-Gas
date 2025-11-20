@@ -1,0 +1,5 @@
+{
+  "name": "arduino-gas-sensor-dashboard",
+  "description": "Um dashboard web para monitorar dados de sensores de gás conectados a um Arduino.",
+  "requestFramePermissions": []
+}
